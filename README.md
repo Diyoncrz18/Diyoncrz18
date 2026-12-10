@@ -45,6 +45,11 @@
 </p>
 
 <p align="center">
+  <img src="https://diyon-stats.vercel.app/api/cards/stats?username=Diyoncrz18&theme=obsidian" alt="GitHub Stats" width="49%" />
+  <img src="https://diyon-stats.vercel.app/api/cards/productive-time?username=Diyoncrz18&theme=obsidian&timeZone=Asia/Makassar" alt="Productive Time" width="49%" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Diyoncrz18&theme=github-dark-blue&border_radius=10" alt="GitHub Streak" />
 </p>
 
