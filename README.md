@@ -36,6 +36,15 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
+  <img src="https://diyon-stats.vercel.app/api/cards/profile-details?username=Diyoncrz18&theme=obsidian" alt="Profile Details" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://diyon-stats.vercel.app/api/cards/repos-per-language?username=Diyoncrz18&theme=obsidian" alt="Repos per Language" width="49%" />
+  <img src="https://diyon-stats.vercel.app/api/cards/most-commit-language?username=Diyoncrz18&theme=obsidian" alt="Most Commit Language" width="49%" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Diyoncrz18&theme=github-dark-blue&border_radius=10" alt="GitHub Streak" />
 </p>
 
