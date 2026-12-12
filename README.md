@@ -49,16 +49,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Diyoncrz18&theme=github_dark&bg_color=0f111a&title_color=ede9fe&text_color=9ca3af&icon_color=a78bfa&chart_color=8b5cf6&border_color=262a3b&timeZone=Asia/Makassar" alt="Productive Time" width="49%" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Diyoncrz18&theme=github-dark-blue&border_radius=10" alt="GitHub Streak" />
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diyoncrz18&bg_color=0d1117&color=58a6ff&title_color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
-</p>
-
 ## ✍️ Random Dev Quote
 
 <p align="center">
