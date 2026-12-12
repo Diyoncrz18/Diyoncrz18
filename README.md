@@ -36,17 +36,17 @@
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Diyoncrz18&theme=github_dark&bg_color=0f111a&title_color=ede9fe&text_color=9ca3af&icon_color=a78bfa&chart_color=8b5cf6&border_color=262a3b" alt="Profile Details" width="100%" />
+  <img src="./profile-summary-card-output/obsidian/0-profile-details.svg" alt="Profile Details" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Diyoncrz18&theme=github_dark&bg_color=0f111a&title_color=ede9fe&text_color=9ca3af&icon_color=a78bfa&chart_color=8b5cf6&border_color=262a3b" alt="Repos per Language" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Diyoncrz18&theme=github_dark&bg_color=0f111a&title_color=ede9fe&text_color=9ca3af&icon_color=a78bfa&chart_color=8b5cf6&border_color=262a3b" alt="Most Commit Language" width="49%" />
+  <img src="./profile-summary-card-output/obsidian/1-repos-per-language.svg" alt="Repos per Language" width="49%" />
+  <img src="./profile-summary-card-output/obsidian/2-most-commit-language.svg" alt="Most Commit Language" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Diyoncrz18&theme=github_dark&bg_color=0f111a&title_color=ede9fe&text_color=9ca3af&icon_color=a78bfa&chart_color=8b5cf6&border_color=262a3b" alt="GitHub Stats" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Diyoncrz18&theme=github_dark&bg_color=0f111a&title_color=ede9fe&text_color=9ca3af&icon_color=a78bfa&chart_color=8b5cf6&border_color=262a3b&timeZone=Asia/Makassar" alt="Productive Time" width="49%" />
+  <img src="./profile-summary-card-output/obsidian/3-stats.svg" alt="GitHub Stats" width="49%" />
+  <img src="./profile-summary-card-output/obsidian/4-productive-time.svg" alt="Productive Time" width="49%" />
 </p>
 
 ## ✍️ Random Dev Quote
