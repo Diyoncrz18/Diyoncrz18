@@ -40,11 +40,6 @@
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/obsidian/1-repos-per-language.svg" alt="Repos per Language" width="49%" />
-  <img src="./profile-summary-card-output/obsidian/2-most-commit-language.svg" alt="Most Commit Language" width="49%" />
-</p>
-
-<p align="center">
   <img src="./profile-summary-card-output/obsidian/3-stats.svg" alt="GitHub Stats" width="49%" />
   <img src="./profile-summary-card-output/obsidian/4-productive-time.svg" alt="Productive Time" width="49%" />
 </p>
