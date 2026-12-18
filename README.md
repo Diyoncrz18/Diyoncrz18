@@ -1,50 +1,44 @@
-<h1 align="center">Hi 👋 I'm Dion Kobi</h1>
-<h3 align="center">Software Engineer • AI Automation • Full Stack Developer</h3>
+<a href="https://diyondev.my.id">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <img src="./assets/header-light.svg" alt="Dion Kobi. Software engineer. Full-stack and AI automation." width="100%" />
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://diyondev.my.id">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI+Automation+Enthusiast;React+%7C+Next.js+%7C+Spring+Boot+%7C+Laravel" alt="Typing SVG" />
-  </a>
-</p>
+Hi, I'm Dion. I build web applications end to end and the automation that keeps them running quietly in the background. Most days that means React and Next.js on the front, Spring Boot, Laravel or Node.js behind it, and a database I've thought about carefully.
 
-## 🌐 Connect with Me
+Lately most of my work involves AI: agents that act within limits their owners set, LLM features inside everyday apps, and automation with n8n and Telegram bots. Many of my projects are open source, self-hostable, and built for Indonesian users and small businesses. I care about software that is boring to operate, easy to read, and honest about what it does.
 
-<p align="center">
-  <a href="https://diyondev.my.id"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/dion-kobi-b1186b312/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:dkobi16@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
+Portfolio and case studies live at [diyondev.my.id](https://diyondev.my.id).
 
-## 💻 Tech Stack
+## Now
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,tailwind,nodejs,express,java,spring,kotlin,cs,php,laravel,python,go,rust,tensorflow,sklearn,mysql,postgres,mongodb,firebase,redis,docker,git,github,linux,vercel,postman,figma&perline=11&theme=dark" alt="Tech stack" />
-</p>
+- Building [Recourse](https://github.com/Diyoncrz18/Recourse), an AI recovery agent for marketplace sellers, for Tech League 2026 (GDG on Campus IPB)
+- Growing [Everwyn](https://github.com/Diyoncrz18/Everwyn) and [QRISTrack](https://github.com/Diyoncrz18/Qristrack) as open-source, self-hosted tools
+- Exploring AI video production with Remotion and Claude Code in [Framecipe](https://github.com/Diyoncrz18/Framecipe)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bot" />
-</p>
+## Selected work
 
-## 📊 GitHub Analytics
+| Project | Stack | What it does |
+| --- | --- | --- |
+| [Framecipe](https://github.com/Diyoncrz18/Framecipe) | Next.js, Remotion, Python | AI video and motion-graphics studio. Write a recipe once, then Claude Code scripts, renders and reviews a consistent video for any topic, all on your own machine. |
+| [Everwyn](https://github.com/Diyoncrz18/Everwyn) | Next.js, Supabase, AI SDK | Personal finance, budgets, bills, schedule and projects in one self-hostable app, with an AI assistant that reads your data and drafts entries. [Live](https://everwyn.vercel.app) |
+| [QRISTrack](https://github.com/Diyoncrz18/Qristrack) | Python, Kotlin, Docker | Automatic QRIS payment detection for merchants, read from payment notifications on an Android phone. No bank API and no per-transaction gateway fees. |
+| [Recourse](https://github.com/Diyoncrz18/Recourse) | Next.js, TypeScript | AI agent that helps marketplace sellers recover money owed to them, within rules the seller writes. In progress. [Live](https://recourse-lemon.vercel.app) |
 
-<p align="center">
-  <img src="./profile-summary-card-output/obsidian/0-profile-details.svg" alt="Profile Details" width="100%" />
-</p>
+## Toolbox
 
-<p align="center">
-  <img src="./profile-summary-card-output/obsidian/3-stats.svg" alt="GitHub Stats" width="49%" />
-  <img src="./profile-summary-card-output/obsidian/4-productive-time.svg" alt="Productive Time" width="49%" />
-</p>
+- **Languages:** TypeScript, JavaScript, Java, Kotlin, C#, PHP, Python, Go, Rust
+- **Frontend:** React, Next.js, Astro, Tailwind CSS, React Native, Expo, Jetpack Compose
+- **Backend:** Node.js, Express, Spring Boot, Laravel, GraphQL, Prisma
+- **Data:** PostgreSQL, Supabase, MySQL, MongoDB, Redis, Firebase
+- **AI and automation:** Claude Code, OpenAI API, AI SDK, Remotion, TensorFlow, scikit-learn, n8n, Telegram bots
+- **Tooling:** Docker, Podman, Linux, Git, Vercel, Postman, Figma
 
-## ✍️ Random Dev Quote
+## Elsewhere
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
-</p>
+[Portfolio](https://diyondev.my.id) · [LinkedIn](https://www.linkedin.com/in/dion-kobi-b1186b312/) · [dkobi16@gmail.com](mailto:dkobi16@gmail.com)
+
+---
+
+<sub>Thanks for stopping by. If something here is useful to you, a star or a message is always welcome.</sub>
